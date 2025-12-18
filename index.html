@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio Stipen</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+
+<nav class="navbar">
+    <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#project">Projek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <button id="darkToggle">🔳</button>
+    <span id="menuToggle">☰</span>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero reveal">
+    <img src="image/pp.jpeg" alt="Foto Profil" class="profile-img">
+
+
+    <h1>Portofolio Stipen</h1>
+    <p>Web Developer | SMK RPL</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+    <h2>Tentang Saya</h2>
+
+    <div class="about-card">
+        <p>
+            Saya adalah siswa jurusan <span class="highlight">Rekayasa Perangkat Lunak (RPL)</span>
+            yang tertarik pada pengembangan website dan aplikasi.
+        </p>
+
+        <p>
+            Saya menguasai dasar
+            <span class="skill">HTML</span>,
+            <span class="skill">CSS</span>,
+            <span class="skill">JavaScript</span>,
+            dan <span class="skill">PHP</span>
+            untuk membuat website portofolio dan sistem CRUD.
+        </p>
+
+        <p>
+            Saya senang belajar hal baru, terbiasa bekerja secara tim,
+            dan memiliki tujuan untuk menjadi
+            <strong>Web Developer</strong>.
+        </p>
+
+        <button class="about-btn" onclick="showMore()">
+            Lihat Selengkapnya
+        </button>
+
+        <p id="more-text" class="hidden">
+            Melalui pembelajaran di sekolah dan kegiatan PKL, saya terus
+            mengembangkan kemampuan teknis dan soft skill agar siap
+            menghadapi dunia kerja dan industri IT.
+        </p>
+    </div>
+    
+
+</section>
+
+</section>
+
+
+
+<!-- SKILL -->
+<section id="skill" class="section reveal">
+    <h2>Skill</h2>
+    <div class="skill-box">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">PHP</div>
+    </div>
+    <section id="about-extra" class="section reveal">
+
+    <!-- Typing Text -->
+    <h3 class="typing"></h3>
+
+    <!-- Statistik -->
+    <div class="stats">
+        <div class="stat">
+            <h4>5+</h4>
+            <p>Project</p>
+        </div>
+        <div class="stat">
+            <h4>4</h4>
+            <p>Bahasa</p>
+        </div>
+        <div class="stat">
+            <h4>3</h4>
+            <p>Tahun Belajar</p>
+        </div>
+    </div>
+
+    <!-- Skill Progress -->
+    <h3>Skill</h3>
+    <div class="skill-bar">
+        <span>HTML</span>
+        <div class="bar"><div style="width:90%"></div></div>
+
+        <span>CSS</span>
+        <div class="bar"><div style="width:85%"></div></div>
+
+        <span>JavaScript</span>
+        <div class="bar"><div style="width:70%"></div></div>
+
+        <span>PHP</span>
+        <div class="bar"><div style="width:75%"></div></div>
+    </div>
+
+    <!-- Timeline -->
+    <h3>Perjalanan RPL</h3>
+    <ul class="timeline">
+        <li>Belajar dasar HTML & CSS</li>
+        <li>Membuat website portofolio</li>
+        <li>Membuat CRUD PHP & MySQL</li>
+        <li>Persiapan PKL</li>
+    </ul>
+</section>
+
+<!-- PROJECT -->
+
+    <section id="project" class="section reveal">
+    <h2>Project Saya</h2>
+    <p class="subtitle">Beberapa project yang pernah saya kerjakan</p>
+
+    <div class="project-container">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <img src="image/tt.jpg" alt="Project Portofolio">
+            <div class="project-content">
+                <h3>Website Portofolio</h3>
+                <p>Website pribadi menggunakan HTML, CSS, dan JavaScript.</p>
+                <span class="tech">HTML • CSS • JS</span>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <img src="image/hoho.jpg" alt="Project CRUD">
+            <div class="project-content">
+                <h3>Sistem CRUD PHP</h3>
+                <p>Aplikasi CRUD dengan login menggunakan PHP & MySQL.</p>
+                <span class="tech">PHP • MySQL</span>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <img src="image/vv.jpg" alt="Landing Page">
+            <div class="project-content">
+                <h3>Landing Page</h3>
+                <p>Landing page responsif dengan desain modern.</p>
+                <span class="tech">HTML • CSS</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="section reveal">
+    <h2>Kontak Saya</h2>
+    <p class="subtitle">Silakan hubungi saya melalui form di bawah</p>
+
+    <form action="send.php" method="POST" class="contact-form">
+        <input type="text" name="nama" placeholder="Nama Lengkap" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="pesan" placeholder="Pesan" rows="5" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</section>
+<div class="floating-social">
+    <a href="https://instagram.com/stipenn21_" target="_blank" class="float-icon ig">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://discord.com/users/anonymous_3209i_73630" target="_blank" class="float-icon dc">
+        <i class="fab fa-discord"></i>
+    </a>
+</div>
+
+
+
+
+<footer class="footer">
+    © 2025 Portofolio Stipen
+</footer>
+
+<script src="js/script.js"></script>
+
+</div>
+</body>
+</html>

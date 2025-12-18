@@ -1,0 +1,595 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a; /* background utama */
+    color: #e5e7eb; /* warna teks */
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #020617;
+    padding: 15px;
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(0,0,0,.6);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+.navbar ul li a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    color: #94a3b8;
+}
+
+/* SECTION */
+.section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* CARD */
+.skill-box,
+.project-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: #020617;
+    padding: 30px;
+    width: 180px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.7);
+    transition: .3s;
+    border: 1px solid #1e293b;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(56,189,248,.4);
+}
+
+/* CONTACT */
+#contact p {
+    color: #cbd5f5;
+}
+
+/* FOOTER */
+.footer {
+    background: #020617;
+    color: #94a3b8;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ANIMASI SCROLL */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* LIGHT MODE */
+body.light {
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+body.light .navbar,
+body.light .footer {
+    background: #e5e7eb;
+}
+
+body.light .navbar a {
+    color: #0f172a;
+}
+
+body.light .hero {
+    background: linear-gradient(135deg, #e5e7eb, #cbd5f5);
+    color: #0f172a;
+}
+
+body.light .card {
+    background: white;
+    color: #0f172a;
+    border: 1px solid #cbd5f5;
+}
+.navbar a.active {
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 5px;
+}
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow:
+        0 0 10px rgba(56,189,248,.6),
+        0 0 30px rgba(56,189,248,.4);
+}
+.hero h1 {
+    text-shadow:
+        0 0 10px rgba(56,189,248,.8),
+        0 0 30px rgba(56,189,248,.6);
+}
+.navbar a:hover {
+    text-shadow: 0 0 10px rgba(56,189,248,.8);
+}
+@media (max-width: 768px) {
+
+    .navbar ul {
+        flex-direction: column;
+        background: #020617;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        display: none;
+    }
+
+    .navbar ul.show {
+        display: flex;
+    }
+
+    .navbar ul li {
+        margin: 15px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+#menuToggle {
+    display: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    #menuToggle {
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 15px;
+    }
+}
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid #38bdf8;
+}
+.profile-img {
+    transition: .3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(56,189,248,.7);
+}
+.profile-img:hover {
+    transform: scale(1.05);
+    transition: .3s;
+    box-shadow: 0 0 20px rgba(56,189,248,.7);
+}
+#about {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+#about p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+.about-card {
+    background: #0f172a;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,.4);
+}
+
+.about-card p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Highlight jurusan */
+.highlight {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+/* Skill badge */
+.skill {
+    background: #1e293b;
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin: 0 3px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.skill:hover {
+    background: #38bdf8;
+    color: #020617;
+}
+
+/* Tombol */
+.about-btn {
+    background: linear-gradient(135deg, #38bdf8, #6366f1);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 999px;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: .3s;
+}
+
+.about-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Text tambahan */
+.hidden {
+    display: none;
+    margin-top: 15px;
+}
+/* Typing */
+.typing {
+    color: #38bdf8;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Statistik */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    background: #0f172a;
+    padding: 20px;
+    border-radius: 15px;
+    width: 150px;
+}
+
+.stat h4 {
+    font-size: 28px;
+    color: #38bdf8;
+}
+
+/* Skill Bar */
+.skill-bar {
+    max-width: 600px;
+    margin: auto;
+}
+
+.bar {
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.bar div {
+    height: 10px;
+    background: linear-gradient(90deg,#38bdf8,#6366f1);
+}
+
+/* Timeline */
+.timeline {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.timeline li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    border-left: 3px solid #38bdf8;
+}
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* Container */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Card */
+.project-card {
+    background: #0f172a;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    transition: .4s;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 30px rgba(56,189,248,.5);
+}
+
+/* Image */
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Content */
+.project-content {
+    padding: 20px;
+}
+
+.project-content h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.project-content p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.tech {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #020617;
+    background: linear-gradient(90deg,#38bdf8,#6366f1);
+    padding: 5px 10px;
+    border-radius: 999px;
+}
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    padding: 12px 15px;
+    border-radius: 10px;
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+.contact-form button {
+    background: linear-gradient(135deg,#38bdf8,#6366f1);
+    border: none;
+    padding: 12px;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contact-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(56,189,248,.6);
+}
+.contact-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.social {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-weight: bold;
+    color: white;
+    transition: .3s;
+}
+
+/* WhatsApp */
+.social.wa {
+    background: #22c55e;
+}
+
+.social.wa:hover {
+    box-shadow: 0 0 20px rgba(34,197,94,.7);
+    transform: scale(1.05);
+}
+
+/* Instagram */
+.social.ig {
+    background: linear-gradient(45deg,#f58529,#dd2a7b,#8134af);
+}
+
+.social.ig:hover {
+    box-shadow: 0 0 20px rgba(221,42,123,.7);
+    transform: scale(1.05);
+}
+.contact-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.social {
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: .3s;
+}
+
+/* Instagram */
+.social.ig {
+    background: linear-gradient(45deg,#f58529,#dd2a7b,#8134af);
+}
+
+.social.ig:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(221,42,123,.7);
+}
+
+/* Discord */
+.social.dc {
+    background: #5865F2;
+}
+
+.social.dc:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(88,101,242,.7);
+}
+
+.social i {
+    font-size: 18px;
+}
+/* Floating container */
+.floating-social {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+}
+
+/* Icon bulat */
+.float-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,.4);
+    animation: float 3s ease-in-out infinite;
+    transition: .3s;
+}
+
+/* Hover */
+.float-icon:hover {
+    transform: scale(1.15);
+}
+
+/* Instagram */
+.float-icon.ig {
+    background: linear-gradient(45deg,#f58529,#dd2a7b,#8134af);
+}
+
+/* Discord */
+.float-icon.dc {
+    background: #5865F2;
+    animation-delay: 1.5s;
+}
+
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
